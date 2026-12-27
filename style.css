@@ -8,3 +8,7 @@ hr{
   height: 1.5px;
   width: 50%;
 }
+ol{
+  margin: 0px;
+  padding: 0px;
+}
